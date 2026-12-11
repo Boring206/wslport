@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+The program itself is unchanged. It is built again with current tools.
+
+- The executables are built with Go 1.26.12, `golang.org/x/sys` 0.51.0 and `go-runewidth` 0.0.32
+  (were Go 1.26.9, 0.49.0 and 0.0.30). Go 1.26.10 to 1.26.12 fix vulnerabilities in the standard
+  library that package scanners report against the module. Go's own checker (`govulncheck`) finds
+  none of them reachable from wslport's code, with the old tools as with the new ones.
+
 ## 0.1.2
 
 Corrections to what the npm launcher says inside WSL when Windows programs cannot be started.
